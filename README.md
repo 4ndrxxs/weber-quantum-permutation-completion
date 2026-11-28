@@ -22,6 +22,10 @@ Nechita and Pillet’s SudoQ imposes rank one and requires an orthonormal basis 
 
 The public GitHub search on 28 November 2026 traced the exact existence and uniqueness proofs to this project’s earlier archive. [Archived existence proof](https://github.com/4ndrxxs/formal-combinatorics/blob/1024b8d59eca29300691c87cb92c1c1fa51940c6/Quantum/WeberCompletion.lean) · [Archived uniqueness proof](https://github.com/4ndrxxs/formal-combinatorics/blob/1024b8d59eca29300691c87cb92c1c1fa51940c6/Quantum/WeberUniqueness.lean)
 
+## English manuscript
+
+Weber's Problems 3.5 and 3.6 are treated in one paper. For pairwise commuting clues, existence of any completion guarantees a commuting completion. The paper also proves that uniqueness among commuting completions is equivalent to uniqueness among all completions. [English manuscript (PDF)](https://github.com/4ndrxxs/weber-projection-splittings/blob/main/paper/main.pdf) · [LaTeX source](https://github.com/4ndrxxs/weber-projection-splittings/blob/main/paper/main.tex)
+
 ## Check the proofs
 
 From the repository root, with Lean and mathlib pinned to v4.36.0, run
